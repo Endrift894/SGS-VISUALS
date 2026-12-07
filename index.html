@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+      }
+      if (location.hash) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+      window.scrollTo(0, 0);
+    </script>
+    <title>SGS VISUALS — Building Digital Experiences for a Connected World</title>
+    <meta
+      name="description"
+      content="SGS VISUALS is a digital solutions studio helping businesses establish and grow their online presence through modern website development, AI-powered solutions, UI/UX design and custom digital tools."
+    />
+    <meta
+      property="og:title"
+      content="SGS VISUALS — Building Digital Experiences for a Connected World"
+    />
+    <meta
+      property="og:description"
+      content="SGS VISUALS is a digital solutions studio helping businesses establish and grow their online presence through modern website development, AI-powered solutions, UI/UX design and custom digital tools."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@1,5..1200,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-bg-main text-ink antialiased selection:bg-accent selection:text-on-accent">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
